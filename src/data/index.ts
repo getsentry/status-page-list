@@ -12,6 +12,7 @@ export { algoliaStatusInfo } from "./algolia";
 export { alibabaCloudStatusInfo } from "./alibaba_cloud";
 export { amazonWebServicesStatusInfo } from "./amazon_web_services";
 export { amplitudeStatusInfo } from "./amplitude";
+export { apidlyStatusInfo } from "./apidly";
 export { appleDeveloperStatusInfo } from "./apple_developer";
 export { appsflyerStatusInfo } from "./appsflyer";
 export { appveyorStatusInfo } from "./appveyor";

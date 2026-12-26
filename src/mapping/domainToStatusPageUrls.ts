@@ -34,6 +34,8 @@ export const domainToStatusPageUrls = {
   "*.amazonaws.com": "https://health.aws.amazon.com/health/status",
   "amplitude.com": "https://status.amplitude.com/",
   "*.amplitude.com": "https://status.amplitude.com/",
+  "apidly.com": "https://apidly.com/status",
+  "*.apidly.com": "https://apidly.com/status",
   "*.apple.com": "https://developer.apple.com/system-status/",
   "appsflyer.com": "https://status.appsflyer.com/",
   "*.appsflyer.com": "https://status.appsflyer.com/",
